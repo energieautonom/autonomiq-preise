@@ -22,7 +22,7 @@
    "quelle": "https://www.ikb.at/energie/photovoltaik/einspeisevertrag"
   },
   "oemag": {
-   "geaendert_am": "2026-11-02T12:40:59+00:00",
+   "geaendert_am": "2026-12-01T09:23:15+00:00",
    "monate": {
     "2026-01": 8.842,
     "2026-02": 8.457,
@@ -33,7 +33,8 @@
     "2026-07": 6.146,
     "2026-08": 8.997,
     "2026-09": 10.168,
-    "2026-10": 14.874
+    "2026-10": 14.874,
+    "2026-11": 14.874
    },
    "quelle": "https://www.oem-ag.at/marktpreis"
   },
@@ -60,5 +61,5 @@
    "quelle": "https://www.ikb.at/energie/photovoltaik/einspeisevertrag"
   }
  },
- "erzeugt_am": "2026-11-02T12:40:59+00:00"
+ "erzeugt_am": "2026-12-01T09:23:15+00:00"
 }
