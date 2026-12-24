@@ -578,577 +578,577 @@
  {
   "start": "2026-12-24T23:00:00+00:00",
   "end": "2026-12-24T23:15:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.13469,
+  "endgueltig": true
  },
  {
   "start": "2026-12-24T23:15:00+00:00",
   "end": "2026-12-24T23:30:00+00:00",
-  "value": 0.14233,
-  "endgueltig": false
+  "value": 0.12824,
+  "endgueltig": true
  },
  {
   "start": "2026-12-24T23:30:00+00:00",
   "end": "2026-12-24T23:45:00+00:00",
-  "value": 0.13307,
-  "endgueltig": false
+  "value": 0.11757,
+  "endgueltig": true
  },
  {
   "start": "2026-12-24T23:45:00+00:00",
   "end": "2026-12-25T00:00:00+00:00",
-  "value": 0.128,
-  "endgueltig": false
+  "value": 0.10778,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T00:00:00+00:00",
   "end": "2026-12-25T00:15:00+00:00",
-  "value": 0.14471,
-  "endgueltig": false
+  "value": 0.1259,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T00:15:00+00:00",
   "end": "2026-12-25T00:30:00+00:00",
-  "value": 0.13799,
-  "endgueltig": false
+  "value": 0.12,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T00:30:00+00:00",
   "end": "2026-12-25T00:45:00+00:00",
-  "value": 0.13496,
-  "endgueltig": false
+  "value": 0.11626,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T00:45:00+00:00",
   "end": "2026-12-25T01:00:00+00:00",
-  "value": 0.13058,
-  "endgueltig": false
+  "value": 0.10732,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T01:00:00+00:00",
   "end": "2026-12-25T01:15:00+00:00",
-  "value": 0.1456,
-  "endgueltig": false
+  "value": 0.116,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T01:15:00+00:00",
   "end": "2026-12-25T01:30:00+00:00",
-  "value": 0.13763,
-  "endgueltig": false
+  "value": 0.10868,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T01:30:00+00:00",
   "end": "2026-12-25T01:45:00+00:00",
-  "value": 0.1341,
-  "endgueltig": false
+  "value": 0.10901,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T01:45:00+00:00",
   "end": "2026-12-25T02:00:00+00:00",
-  "value": 0.13081,
-  "endgueltig": false
+  "value": 0.10819,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T02:00:00+00:00",
   "end": "2026-12-25T02:15:00+00:00",
-  "value": 0.12611,
-  "endgueltig": false
+  "value": 0.11162,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T02:15:00+00:00",
   "end": "2026-12-25T02:30:00+00:00",
-  "value": 0.12578,
-  "endgueltig": false
+  "value": 0.10676,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T02:30:00+00:00",
   "end": "2026-12-25T02:45:00+00:00",
-  "value": 0.13164,
-  "endgueltig": false
+  "value": 0.10301,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T02:45:00+00:00",
   "end": "2026-12-25T03:00:00+00:00",
-  "value": 0.13486,
-  "endgueltig": false
+  "value": 0.10101,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T03:00:00+00:00",
   "end": "2026-12-25T03:15:00+00:00",
-  "value": 0.12637,
-  "endgueltig": false
+  "value": 0.1033,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T03:15:00+00:00",
   "end": "2026-12-25T03:30:00+00:00",
-  "value": 0.12924,
-  "endgueltig": false
+  "value": 0.10269,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T03:30:00+00:00",
   "end": "2026-12-25T03:45:00+00:00",
-  "value": 0.13803,
-  "endgueltig": false
+  "value": 0.10192,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T03:45:00+00:00",
   "end": "2026-12-25T04:00:00+00:00",
-  "value": 0.14399,
-  "endgueltig": false
+  "value": 0.10485,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T04:00:00+00:00",
   "end": "2026-12-25T04:15:00+00:00",
-  "value": 0.12578,
-  "endgueltig": false
+  "value": 0.10289,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T04:15:00+00:00",
   "end": "2026-12-25T04:30:00+00:00",
-  "value": 0.12732,
-  "endgueltig": false
+  "value": 0.10298,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T04:30:00+00:00",
   "end": "2026-12-25T04:45:00+00:00",
-  "value": 0.146,
-  "endgueltig": false
+  "value": 0.1066,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T04:45:00+00:00",
   "end": "2026-12-25T05:00:00+00:00",
-  "value": 0.14908,
-  "endgueltig": false
+  "value": 0.10765,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T05:00:00+00:00",
   "end": "2026-12-25T05:15:00+00:00",
-  "value": 0.13001,
-  "endgueltig": false
+  "value": 0.1036,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T05:15:00+00:00",
   "end": "2026-12-25T05:30:00+00:00",
-  "value": 0.13474,
-  "endgueltig": false
+  "value": 0.10642,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T05:30:00+00:00",
   "end": "2026-12-25T05:45:00+00:00",
-  "value": 0.13824,
-  "endgueltig": false
+  "value": 0.10778,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T05:45:00+00:00",
   "end": "2026-12-25T06:00:00+00:00",
-  "value": 0.14821,
-  "endgueltig": false
+  "value": 0.11121,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T06:00:00+00:00",
   "end": "2026-12-25T06:15:00+00:00",
-  "value": 0.12101,
-  "endgueltig": false
+  "value": 0.10856,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T06:15:00+00:00",
   "end": "2026-12-25T06:30:00+00:00",
-  "value": 0.13931,
-  "endgueltig": false
+  "value": 0.11029,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T06:30:00+00:00",
   "end": "2026-12-25T06:45:00+00:00",
-  "value": 0.14401,
-  "endgueltig": false
+  "value": 0.11501,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T06:45:00+00:00",
   "end": "2026-12-25T07:00:00+00:00",
-  "value": 0.14907,
-  "endgueltig": false
+  "value": 0.12163,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T07:00:00+00:00",
   "end": "2026-12-25T07:15:00+00:00",
-  "value": 0.14334,
-  "endgueltig": false
+  "value": 0.121,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T07:15:00+00:00",
   "end": "2026-12-25T07:30:00+00:00",
-  "value": 0.14525,
-  "endgueltig": false
+  "value": 0.12401,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T07:30:00+00:00",
   "end": "2026-12-25T07:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.12749,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T07:45:00+00:00",
   "end": "2026-12-25T08:00:00+00:00",
-  "value": 0.14477,
-  "endgueltig": false
+  "value": 0.13987,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T08:00:00+00:00",
   "end": "2026-12-25T08:15:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.1295,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T08:15:00+00:00",
   "end": "2026-12-25T08:30:00+00:00",
-  "value": 0.14796,
-  "endgueltig": false
+  "value": 0.14379,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T08:30:00+00:00",
   "end": "2026-12-25T08:45:00+00:00",
-  "value": 0.14886,
-  "endgueltig": false
+  "value": 0.14505,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T08:45:00+00:00",
   "end": "2026-12-25T09:00:00+00:00",
-  "value": 0.14401,
-  "endgueltig": false
+  "value": 0.1499,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T09:00:00+00:00",
   "end": "2026-12-25T09:15:00+00:00",
-  "value": 0.14801,
-  "endgueltig": false
+  "value": 0.1527,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T09:15:00+00:00",
   "end": "2026-12-25T09:30:00+00:00",
-  "value": 0.15027,
-  "endgueltig": false
+  "value": 0.15068,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T09:30:00+00:00",
   "end": "2026-12-25T09:45:00+00:00",
-  "value": 0.14602,
-  "endgueltig": false
+  "value": 0.14919,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T09:45:00+00:00",
   "end": "2026-12-25T10:00:00+00:00",
-  "value": 0.14601,
-  "endgueltig": false
+  "value": 0.15165,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T10:00:00+00:00",
   "end": "2026-12-25T10:15:00+00:00",
-  "value": 0.14971,
-  "endgueltig": false
+  "value": 0.15353,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T10:15:00+00:00",
   "end": "2026-12-25T10:30:00+00:00",
-  "value": 0.14725,
-  "endgueltig": false
+  "value": 0.15437,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T10:30:00+00:00",
   "end": "2026-12-25T10:45:00+00:00",
-  "value": 0.1444,
-  "endgueltig": false
+  "value": 0.15468,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T10:45:00+00:00",
   "end": "2026-12-25T11:00:00+00:00",
-  "value": 0.14271,
-  "endgueltig": false
+  "value": 0.15047,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T11:00:00+00:00",
   "end": "2026-12-25T11:15:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15726,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T11:15:00+00:00",
   "end": "2026-12-25T11:30:00+00:00",
-  "value": 0.14828,
-  "endgueltig": false
+  "value": 0.14945,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T11:30:00+00:00",
   "end": "2026-12-25T11:45:00+00:00",
-  "value": 0.14701,
-  "endgueltig": false
+  "value": 0.15277,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T11:45:00+00:00",
   "end": "2026-12-25T12:00:00+00:00",
-  "value": 0.14,
-  "endgueltig": false
+  "value": 0.14893,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T12:00:00+00:00",
   "end": "2026-12-25T12:15:00+00:00",
-  "value": 0.14601,
-  "endgueltig": false
+  "value": 0.15628,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T12:15:00+00:00",
   "end": "2026-12-25T12:30:00+00:00",
-  "value": 0.14802,
-  "endgueltig": false
+  "value": 0.15308,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T12:30:00+00:00",
   "end": "2026-12-25T12:45:00+00:00",
-  "value": 0.14759,
-  "endgueltig": false
+  "value": 0.15712,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T12:45:00+00:00",
   "end": "2026-12-25T13:00:00+00:00",
-  "value": 0.14801,
-  "endgueltig": false
+  "value": 0.15292,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T13:00:00+00:00",
   "end": "2026-12-25T13:15:00+00:00",
-  "value": 0.146,
-  "endgueltig": false
+  "value": 0.15448,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T13:15:00+00:00",
   "end": "2026-12-25T13:30:00+00:00",
-  "value": 0.15001,
-  "endgueltig": false
+  "value": 0.15606,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T13:30:00+00:00",
   "end": "2026-12-25T13:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15411,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T13:45:00+00:00",
   "end": "2026-12-25T14:00:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15797,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T14:00:00+00:00",
   "end": "2026-12-25T14:15:00+00:00",
-  "value": 0.14747,
-  "endgueltig": false
+  "value": 0.15733,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T14:15:00+00:00",
   "end": "2026-12-25T14:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15652,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T14:30:00+00:00",
   "end": "2026-12-25T14:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15852,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T14:45:00+00:00",
   "end": "2026-12-25T15:00:00+00:00",
-  "value": 0.15102,
-  "endgueltig": false
+  "value": 0.15934,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T15:00:00+00:00",
   "end": "2026-12-25T15:15:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15972,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T15:15:00+00:00",
   "end": "2026-12-25T15:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.16071,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T15:30:00+00:00",
   "end": "2026-12-25T15:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.16607,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T15:45:00+00:00",
   "end": "2026-12-25T16:00:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15835,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T16:00:00+00:00",
   "end": "2026-12-25T16:15:00+00:00",
-  "value": 0.1527,
-  "endgueltig": false
+  "value": 0.1623,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T16:15:00+00:00",
   "end": "2026-12-25T16:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15435,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T16:30:00+00:00",
   "end": "2026-12-25T16:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.1527,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T16:45:00+00:00",
   "end": "2026-12-25T17:00:00+00:00",
-  "value": 0.14902,
-  "endgueltig": false
+  "value": 0.15944,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T17:00:00+00:00",
   "end": "2026-12-25T17:15:00+00:00",
-  "value": 0.153,
-  "endgueltig": false
+  "value": 0.15229,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T17:15:00+00:00",
   "end": "2026-12-25T17:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.1528,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T17:30:00+00:00",
   "end": "2026-12-25T17:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15375,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T17:45:00+00:00",
   "end": "2026-12-25T18:00:00+00:00",
-  "value": 0.14886,
-  "endgueltig": false
+  "value": 0.15434,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T18:00:00+00:00",
   "end": "2026-12-25T18:15:00+00:00",
-  "value": 0.15102,
-  "endgueltig": false
+  "value": 0.15172,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T18:15:00+00:00",
   "end": "2026-12-25T18:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T18:30:00+00:00",
   "end": "2026-12-25T18:45:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.151,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T18:45:00+00:00",
   "end": "2026-12-25T19:00:00+00:00",
-  "value": 0.14602,
-  "endgueltig": false
+  "value": 0.15,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T19:00:00+00:00",
   "end": "2026-12-25T19:15:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T19:15:00+00:00",
   "end": "2026-12-25T19:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.15267,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T19:30:00+00:00",
   "end": "2026-12-25T19:45:00+00:00",
-  "value": 0.14661,
-  "endgueltig": false
+  "value": 0.14956,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T19:45:00+00:00",
   "end": "2026-12-25T20:00:00+00:00",
-  "value": 0.13974,
-  "endgueltig": false
+  "value": 0.14724,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T20:00:00+00:00",
   "end": "2026-12-25T20:15:00+00:00",
-  "value": 0.15152,
-  "endgueltig": false
+  "value": 0.15068,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T20:15:00+00:00",
   "end": "2026-12-25T20:30:00+00:00",
-  "value": 0.15078,
-  "endgueltig": false
+  "value": 0.14979,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T20:30:00+00:00",
   "end": "2026-12-25T20:45:00+00:00",
-  "value": 0.13201,
-  "endgueltig": false
+  "value": 0.14518,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T20:45:00+00:00",
   "end": "2026-12-25T21:00:00+00:00",
-  "value": 0.12578,
-  "endgueltig": false
+  "value": 0.14008,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T21:00:00+00:00",
   "end": "2026-12-25T21:15:00+00:00",
-  "value": 0.15001,
-  "endgueltig": false
+  "value": 0.15302,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T21:15:00+00:00",
   "end": "2026-12-25T21:30:00+00:00",
-  "value": 0.14674,
-  "endgueltig": false
+  "value": 0.14981,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T21:30:00+00:00",
   "end": "2026-12-25T21:45:00+00:00",
-  "value": 0.12578,
-  "endgueltig": false
+  "value": 0.14828,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T21:45:00+00:00",
   "end": "2026-12-25T22:00:00+00:00",
-  "value": 0.12587,
-  "endgueltig": false
+  "value": 0.1417,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T22:00:00+00:00",
   "end": "2026-12-25T22:15:00+00:00",
-  "value": 0.15179,
-  "endgueltig": false
+  "value": 0.148,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T22:15:00+00:00",
   "end": "2026-12-25T22:30:00+00:00",
-  "value": 0.13876,
-  "endgueltig": false
+  "value": 0.13799,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T22:30:00+00:00",
   "end": "2026-12-25T22:45:00+00:00",
-  "value": 0.13166,
-  "endgueltig": false
+  "value": 0.13718,
+  "endgueltig": true
  },
  {
   "start": "2026-12-25T22:45:00+00:00",
   "end": "2026-12-25T23:00:00+00:00",
-  "value": 0.12578,
-  "endgueltig": false
+  "value": 0.12188,
+  "endgueltig": true
  }
 ]
