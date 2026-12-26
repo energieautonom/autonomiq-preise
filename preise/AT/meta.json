@@ -1,9 +1,9 @@
 {
  "zone": "AT",
  "quelle": "entsoe",
- "erzeugt_am": "2026-12-26T00:30:34.336274+00:00",
- "lauf_geplant_fuer": "2026-12-26T00:07:00+00:00",
- "punkte": 287,
+ "erzeugt_am": "2026-12-26T12:17:00.141399+00:00",
+ "lauf_geplant_fuer": "2026-12-26T12:07:00+00:00",
+ "punkte": 288,
  "deckt_von": "2026-12-25T23:00:00+00:00",
  "deckt_bis": "2026-12-28T23:00:00+00:00",
  "einheit": "EUR/kWh"
